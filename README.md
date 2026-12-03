@@ -6,13 +6,15 @@ Built as a team term project for a Data Structures and Algorithms course.
 
 ## What it does
 
-Input is a CSV with a header row:
+Input is a CSV file. With a header row, it finds the pickup zone and time columns by name:
 
 ```
 TripID,PickupZoneID,PickupTime
 1,Z1,2024-01-01 10:30
 2,Z2,2024-01-01 11:05
 ```
+
+Without a header row, as in `SmallTrips.csv`, it expects 6 columns with the pickup zone in column 2 and the pickup time in column 4.
 
 - `topZones(k)`: the `k` zones with the most trips, ordered by count (descending), then zone ID (ascending).
 - `topBusySlots(k)`: the `k` busiest (zone, hour) pairs, ordered by count, then zone ID, then hour.
